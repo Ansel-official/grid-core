@@ -9,4 +9,8 @@
 
 要点：记忆本身没有 attention（打分 + top-k）；读打分 = 语义 TAG 余弦 + 词法 TAG 余弦 + 命中/年龄；写入 = IDF top-S token 选槽。
 
+---
+
+**主仓库**: https://github.com/Ansel-official/traceformer · **论文**: [Traceformer V1.0 论文](https://github.com/Ansel-official/traceformer/blob/main/docs/42-paper-v1.0.md) · **站点**: https://ansel-official.github.io/traceformer/
+
 All Rights Reserved © Ansel
