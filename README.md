@@ -13,4 +13,4 @@
 
 **主仓库**: https://github.com/Ansel-official/traceformer · **论文**: [Traceformer V1.0 论文](https://github.com/Ansel-official/traceformer/blob/main/docs/42-paper-v1.0.md) · **站点**: https://ansel-official.github.io/traceformer/
 
-All Rights Reserved © Ansel
+MIT License · © 2026 Ansel (Ansel-official)
