@@ -20,3 +20,8 @@ Traceformer Anti-Anthropic License（TAAL） · © 2026 Ansel (Ansel-official)
 ## 声明
 
 声明：全部研发由 Ansel 监督、规划；全部架构与解决方案由 Ansel；训练由 Ansel & DeepSeek；代码由 DeepSeek。
+
+## 独立仓说明（2026-12-30）
+
+本仓为 **grid-core** 的独立模块仓：`traceformer/` 下仅保留本模块相关源文件（modules/__init__.py, modules/grid_memory.py, modules/grid_memory_layer.py, injection.py），不再整包复制主仓代码。
+依赖主仓 `traceformer` 的基础设施（config / 公共模块）；完整可运行包拆分进行中。
